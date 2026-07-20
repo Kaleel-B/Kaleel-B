@@ -1,7 +1,20 @@
-# 💫 About Me:
-I'm a Full Stack Developer passionate about building modern, scalable, and user-focused web applications. I enjoy turning ideas into real-world solutions using clean code and modern development practices.<br><br>🚀 What I Do<br>💻 Develop full-stack web applications using the MERN stack<br>🤖 Integrate AI APIs into web applications<br>🎨 Build responsive, accessible, and user-friendly interfaces<br>🔧 Design REST APIs and backend services<br>🚀 Deploy applications using modern cloud platforms
+<h1 align="center">Hi 👋, I'm Kaleel B</h1>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kalil&label=Profile%20views&color=0e75b6&style=flat" alt="kalil" /> </p>
+
+I'm a Full Stack Developer passionate about building modern, scalable, and user-focused web applications. I enjoy turning ideas into real-world solutions using clean code and modern development practices.<br><br>🚀 What I Do<br>💻 Develop full-stack web applications using the MERN stack<br>🤖 Integrate AI APIs into web applications<br>🎨 Build responsive, accessible, and user-friendly interfaces<br>🔧 Design REST APIs and backend services<br>🚀 Deploy applications using modern cloud platforms
+
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kaleel-b" alt="kaleel-b" /></a> </p>
+
+- 🌱 I’m currently learning **AI Agents**
+
+- 👨‍💻 All of my projects are available at [https://portfilo-kaleel.vercel.app/](https://portfilo-kaleel.vercel.app/)
+
+- 📫 How to reach me **kaleelbb97@gmail.com**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+</p>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/https://www.linkedin.com/in/kaleel-b-7338072a5/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaleelbb97@gmail.com) 
