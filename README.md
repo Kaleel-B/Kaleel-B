@@ -1,16 +1,12 @@
 <h1 align="center">Hi 👋, I'm Kaleel B</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kalil&label=Profile%20views&color=0e75b6&style=flat" alt="kalil" /> </p>
-
 I'm a Full Stack Developer passionate about building modern, scalable, and user-focused web applications. I enjoy turning ideas into real-world solutions using clean code and modern development practices.<br><br>🚀 What I Do<br>💻 Develop full-stack web applications using the MERN stack<br>🤖 Integrate AI APIs into web applications<br>🎨 Build responsive, accessible, and user-friendly interfaces<br>🔧 Design REST APIs and backend services<br>🚀 Deploy applications using modern cloud platforms
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kaleel-b" alt="kaleel-b" /></a> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=kalil&label=Profile%20views&color=0e75b6&style=flat" alt="kalil" /> </p>
 
 - 🌱 I’m currently learning **AI Agents**
 
-- 👨‍💻 All of my projects are available at [https://portfilo-kaleel.vercel.app/](https://portfilo-kaleel.vercel.app/)
-
-- 📫 How to reach me **kaleelbb97@gmail.com**
+- 👨‍💻 All of my projects are available at [🌐 My Portfolio](https://portfilo-kaleel.vercel.app/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
